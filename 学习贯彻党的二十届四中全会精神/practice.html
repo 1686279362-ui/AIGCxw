@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title>二十届四中全会</title>
+		<link rel="stylesheet" href="css/index.css">
+		<link rel="stylesheet" href="js/swiper.min.css">
+		<script src="js/jquery.js"></script>
+		<script src="js/swiper.min.js"></script>
+	</head>
+	<body>
+		<nav>
+			<h1>二十届四中全会</h1>
+			<ul>
+				<li><a href="index.html">首页</a></li>
+				<li><a href="summary.html">全会概况</a></li>
+				<li><a href="study.html">学习精神</a></li>
+				<li><a href="practice.html">青年实践</a></li>
+				<li><a href="message.html">留言</a></li>
+				<li><a href="m.html">移动端首页</a></li>
+			</ul>
+			<input type="text" placeholder="请搜索..." class="searchIpt">
+			<button class="searchBtn" onclick="window.location.href = './search.html'">搜索</button>
+		</nav>
+		
+		<!-- 轮播图 -->
+		<div class="banner">
+			<div class="swiper mySwiper swiper-container">
+				<div class="swiper-wrapper">
+					<div class="swiper-slide">
+						<img src="./img/banner1.png" alt="">
+					</div>
+					<div class="swiper-slide">
+						<img src="./img/banner2.png" alt="">
+					</div>
+				</div>
+				<div class="swiper-button-next"></div>
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-pagination"></div>
+			</div>
+		</div>
+		
+		
+		<!-- 内容1 -->
+		<div class="lists banxin">
+			<h3 class="tit">青年实践案例</h3>
+			<p style="font-size: 14px; text-align: center; color: #666; margin-bottom: 20px;">本页面使用了swiper轮播图</p>
+			<div class="tj-list" style="margin-bottom: 20px;" id="hPcList">
+				<!-- <div class="tj-item">
+					<a href="./detail.html">
+						<img src="./img/3.jpg" alt="">
+						<h3>青年学习贯彻全会精神</h3>
+					</a>
+				</div> -->
+			</div>
+		</div>
+		
+		
+		
+		<footer>
+			二十届四中全会（HTML+CSS+Javascript） -- ©2025 
+		</footer>
+	</body>
+</html>
+
+<script>
+	// 轮播图
+	var swiper = new Swiper(".mySwiper", {
+		autoplay: true,
+		pagination: {
+			el: ".swiper-pagination",
+		},
+		navigation: {
+			nextEl: ".swiper-button-next",
+			prevEl: ".swiper-button-prev",
+		},
+	});
+	
+	
+	
+	function homePcList() {
+		let lists = [{
+			title: '青年理论学习小组',
+			img: 'img/1.webp',
+			size: '2024年7月',
+			xk: '理论学习',
+			yp: '青年学习',
+			nc: '小组活动',
+			czxt: '深入学习',
+			price: '学习实践',
+			content: `
+				各地青年理论学习小组积极开展二十届四中全会精神学习活动，通过集中学习、专题研讨、交流分享等形式，深入学习领会全会精神实质。青年们表示，要深刻理解全面深化改革的重要意义，准确把握推进中国式现代化的目标任务，切实把思想和行动统一到全会精神上来，在新时代新征程中展现青春担当。
+			`
+		},
+		{
+			title: '青年志愿服务实践',
+			img: 'img/6.jpg',
+			size: '2024年7月',
+			xk: '志愿服务',
+			yp: '社会实践',
+			nc: '服务群众',
+			czxt: '奉献青春',
+			price: '实践育人',
+			content: `
+				广大青年积极响应全会号召，深入社区、农村、企业开展志愿服务活动，以实际行动践行以人民为中心的发展思想。青年志愿者们通过开展政策宣传、扶贫帮困、环境保护、文化传播等活动，服务人民群众，贡献青春力量，在实践中深化对全会精神的理解和认识。
+			`
+		},
+		{
+			title: '青年创新创业实践',
+			img: 'img/2.png',
+			size: '2024年7月',
+			xk: '创新创业',
+			yp: '科技报国',
+			nc: '产业升级',
+			czxt: '高质量发展',
+			price: '青年担当',
+			content: `
+				青年创业者们认真学习全会关于建设现代化经济体系、推进高质量发展的要求，积极投身创新创业实践。他们聚焦科技创新、产业升级、绿色发展等领域，创办科技企业，研发创新产品，为推动经济高质量发展贡献青春智慧和力量，展现了新时代青年的责任担当。
+			`
+		},
+		{
+			title: '青年法治宣传实践',
+			img: 'img/3.jpg',
+			size: '2024年7月',
+			xk: '法治宣传',
+			yp: '普法教育',
+			nc: '法治意识',
+			czxt: '依法办事',
+			price: '法治建设',
+			content: `
+				青年法律工作者和法学专业学生深入基层开展法治宣传活动，向群众普及法律知识，增强法治意识。他们通过法律咨询、普法讲座、模拟法庭等形式，帮助群众了解法律、运用法律，以实际行动推进法治社会建设，为完善中国特色社会主义法治体系贡献青春力量。
+			`
+		},
+		{
+			title: '青年文化传承实践',
+			img: 'img/6.jpg',
+			size: '2024年7月',
+			xk: '文化传承',
+			yp: '文化创新',
+			nc: '文化自信',
+			czxt: '文化传播',
+			price: '文化强国',
+			content: `
+				青年文化工作者和青年学生积极参与文化传承和创新实践，通过创作文艺作品、开展文化活动、传播优秀文化等方式，传承弘扬中华优秀传统文化，繁荣发展社会主义文化。他们用青春的方式讲好中国故事，传播中国声音，为推进文化强国建设贡献青春力量。
+			`
+		},
+		{
+			title: '青年乡村振兴实践',
+			img: 'img/3.jpg',
+			size: '2024年7月',
+			xk: '乡村振兴',
+			yp: '农村发展',
+			nc: '共同富裕',
+			czxt: '青年下乡',
+			price: '服务三农',
+			content: `
+				广大青年积极响应全会关于扎实推进共同富裕的号召，深入农村开展乡村振兴实践。青年们通过科技助农、电商扶贫、教育帮扶、产业带动等方式，帮助农民增收致富，推动农村发展，为实现共同富裕目标贡献青春力量，展现了新时代青年的家国情怀和责任担当。
+			`
+		},{
+			title: '青年环保实践行动',
+			img: 'img/1.webp',
+			size: '2024年7月',
+			xk: '环境保护',
+			yp: '绿色发展',
+			nc: '生态文明',
+			czxt: '美丽中国',
+			price: '可持续发展',
+			content: `
+				青年环保志愿者积极开展环保实践活动，通过植树造林、垃圾分类、节能减排、环保宣传等方式，推动绿色发展，建设美丽中国。他们以实际行动践行绿色发展理念，为推进生态文明建设、实现可持续发展贡献青春力量，展现了新时代青年的环保意识和责任担当。
+			`
+		},{
+			title: '青年网络文明实践',
+			img: 'img/2.png',
+			size: '2024年7月',
+			xk: '网络文明',
+			yp: '网络空间',
+			nc: '正能量传播',
+			czxt: '清朗网络',
+			price: '网络治理',
+			content: `
+				青年网络工作者和青年网民积极参与网络文明建设，通过创作正能量内容、传播主流价值、抵制网络谣言、维护网络秩序等方式，营造清朗网络空间。他们用青春的力量传播正能量，弘扬主旋律，为构建健康向上的网络环境贡献青春力量，展现了新时代青年的网络素养和责任担当。
+			`
+		}]
+	
+		var box;
+		lists.forEach((item) => {
+			box = `
+				 <div class="tj-item">
+				 	<a href="./detail.html?content=${item.title}=${item.img}=
+					 ${item.size}=${item.xk}=${item.yp}=${item.nc}=${item.czxt}
+					 =${item.price}=${item.content}">
+				 		<img src="${item.img}" alt="">
+				 		<h3>${item.title}</h3>
+				 	</a>
+				 </div>
+			`
+			$('#hPcList').append(box);
+		})
+	}
+	
+	homePcList();
+</script>

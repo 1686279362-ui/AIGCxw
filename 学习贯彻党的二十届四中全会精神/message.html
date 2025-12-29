@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8" />
+	<title>二十届四中全会-关于我们</title>
+	<link rel="stylesheet" href="css/index.css">
+	<link rel="stylesheet" href="js/swiper.min.css">
+	<script src="js/jquery.js"></script>
+	<script src="js/swiper.min.js"></script>
+</head>
+
+<body>
+	<nav>
+		<h1>二十届四中全会</h1>
+		<ul>
+			<li><a href="index.html">首页</a></li>
+			<li><a href="summary.html">全会概况</a></li>
+			<li><a href="study.html">学习精神</a></li>
+			<li><a href="practice.html">青年实践</a></li>
+			<li><a href="message.html">留言</a></li>
+			<li><a href="m.html">移动端首页</a></li>
+		</ul>
+		<input type="text" placeholder="请搜索..." class="searchIpt">
+		<button class="searchBtn" onclick="window.location.href = './search.html'">搜索</button>
+	</nav>
+
+	<img src="./img/b6.jpg" alt="" class="hengImg">
+
+
+	<div class="about banxin" style="padding: 0 50px;">
+		<h3 class="tit">反馈留言</h3>
+		<!-- 留言表单 -->
+		<div class="message-form">
+			<h4 class="form-title">在线留言</h4>
+			<form id="messageForm">
+				<div class="form-group">
+					<label for="name">姓名：</label>
+					<input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+				</div>
+				<div class="form-group">
+					<label for="phone">联系电话：</label>
+					<input type="tel" id="phone" name="phone" placeholder="请输入您的联系电话" required>
+				</div>
+				<div class="form-group">
+					<label for="email">邮箱：</label>
+					<input type="email" id="email" name="email" placeholder="请输入您的邮箱地址">
+				</div>
+				<div class="form-group">
+					<label for="content">留言内容：</label>
+					<textarea id="content" name="content" rows="6" placeholder="请输入您的留言内容" required></textarea>
+				</div>
+				<div class="form-group">
+					<button type="submit" class="submit-btn">提交留言</button>
+					<button type="reset" class="reset-btn">重置</button>
+				</div>
+			</form>
+		</div>
+	</div>
+
+	<footer>
+		二十届四中全会（HTML+CSS+Javascript） -- ©2025
+	</footer>
+</body>
+
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title>二十届四中全会</title>
+		<link rel="stylesheet" href="css/index.css">
+		<link rel="stylesheet" href="js/swiper.min.css">
+		<script src="js/jquery.js"></script>
+		<script src="js/swiper.min.js"></script>
+	</head>
+	<body>
+		<nav>
+			<h1>二十届四中全会</h1>
+			<ul>
+				<li><a href="index.html">首页</a></li>
+				<li><a href="summary.html">全会概况</a></li>
+				<li><a href="study.html">学习精神</a></li>
+				<li><a href="practice.html">青年实践</a></li>
+				<li><a href="message.html">留言</a></li>
+				<li><a href="m.html">移动端首页</a></li>
+			</ul>
+			<input type="text" placeholder="请搜索..." class="searchIpt">
+			<button class="searchBtn" onclick="window.location.href = './search.html'">搜索</button>
+		</nav>
+		
+		<!-- 轮播图 -->
+		<div class="banner">
+			<div class="swiper mySwiper swiper-container">
+				<div class="swiper-wrapper">
+					<div class="swiper-slide">
+						<img src="./img/banner2.png" alt="">
+					</div>
+					<div class="swiper-slide">
+						<img src="./img/banner1.png" alt="">
+					</div>
+				</div>
+				<div class="swiper-button-next"></div>
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-pagination"></div>
+			</div>
+		</div>
+		
+		
+		<!-- 内容1 -->
+		<div class="lists banxin">
+			<h3 class="tit">学习精神内容</h3>
+			<p style="font-size: 14px; text-align: center; color: #666; margin-bottom: 20px;">本页面使用了swiper轮播图</p>
+			<div class="tj-list" style="margin-bottom: 20px;" id="hPcList">
+				<!-- <div class="tj-item">
+					<a href="./detail.html">
+						<img src="./img/3.jpg" alt="">
+						<h3>二十届四中全会重要精神</h3>
+					</a>
+				</div> -->
+			</div>
+		</div>
+		
+		
+		<footer>
+			二十届四中全会（HTML+CSS+Javascript） -- ©2025 
+		</footer>
+	</body>
+</html>
+
+<script>
+	// 轮播图
+	var swiper = new Swiper(".mySwiper", {
+		autoplay: true,
+		pagination: {
+			el: ".swiper-pagination",
+		},
+		navigation: {
+			nextEl: ".swiper-button-next",
+			prevEl: ".swiper-button-prev",
+		},
+	});
+	
+	
+	
+	function homePcList() {
+		let lists = [{
+			title: '全面深化改革推进中国式现代化',
+			img: 'img/1.webp',
+			size: '2024年7月',
+			xk: '深化改革',
+			yp: '中国式现代化',
+			nc: '制度体系',
+			czxt: '党的领导',
+			price: '重要决定',
+			content: `
+				二十届四中全会强调，全面深化改革是推进中国式现代化的根本动力。要坚持和完善社会主义基本经济制度，充分发挥市场在资源配置中的决定性作用，更好发挥政府作用。要健全党的领导制度体系，完善党领导各项事业的具体制度，确保党始终总揽全局、协调各方。要完善中国特色社会主义法治体系，建设社会主义法治国家。要坚持以人民为中心的发展思想，不断实现人民对美好生活的向往。要统筹发展和安全，有效防范化解重大风险，维护国家安全和社会稳定。
+			`
+		},
+		{
+			title: '健全党的领导制度体系',
+			img: 'img/6.jpg',
+			size: '2024年7月',
+			xk: '党的领导',
+			yp: '制度体系',
+			nc: '总揽全局',
+			czxt: '协调各方',
+			price: '核心任务',
+			content: `
+				全会指出，要健全党的领导制度体系，完善党领导各项事业的具体制度，确保党始终总揽全局、协调各方。党的领导是中国特色社会主义最本质的特征，是中国特色社会主义制度的最大优势。要坚持和加强党的全面领导，完善党的领导方式，提高党的领导水平。要健全党统一领导、全面覆盖、权威高效的监督体系，确保党的路线方针政策和决策部署得到全面贯彻落实。
+			`
+		},
+		{
+			title: '完善中国特色社会主义法治体系',
+			img: 'img/2.png',
+			size: '2024年7月',
+			xk: '法治体系',
+			yp: '依法治国',
+			nc: '法治国家',
+			czxt: '法治政府',
+			price: '法治社会',
+			content: `
+				全会强调，要完善中国特色社会主义法治体系，建设社会主义法治国家。要坚持依法治国、依法执政、依法行政共同推进，坚持法治国家、法治政府、法治社会一体建设。要完善以宪法为核心的中国特色社会主义法律体系，加强重点领域立法，推进科学立法、民主立法、依法立法。要深化司法体制改革，完善司法责任制，健全司法权力运行机制，确保司法公正高效权威。
+			`
+		},
+		{
+			title: '坚持以人民为中心的发展思想',
+			img: 'img/3.jpg',
+			size: '2024年7月',
+			xk: '人民中心',
+			yp: '美好生活',
+			nc: '共同富裕',
+			czxt: '民生保障',
+			price: '发展目标',
+			content: `
+				全会要求，要坚持以人民为中心的发展思想，不断实现人民对美好生活的向往。要始终把人民放在心中最高位置，把人民对美好生活的向往作为奋斗目标。要扎实推进共同富裕，让改革发展成果更多更公平惠及全体人民。要健全基本公共服务体系，提高公共服务水平，不断增强人民群众的获得感、幸福感、安全感。要完善社会治理体系，健全共建共治共享的社会治理制度。
+			`
+		},
+		{
+			title: '统筹发展和安全',
+			img: 'img/6.jpg',
+			size: '2024年7月',
+			xk: '发展安全',
+			yp: '风险防范',
+			nc: '国家安全',
+			czxt: '社会稳定',
+			price: '安全发展',
+			content: `
+				全会强调，要统筹发展和安全，有效防范化解重大风险，维护国家安全和社会稳定。要坚持总体国家安全观，统筹传统安全和非传统安全，把安全发展贯穿国家发展各领域和全过程。要健全国家安全体系，增强国家安全能力，完善国家安全法治体系、战略体系、政策体系、风险监测预警体系、国家应急管理体系。要加强国家安全宣传教育，增强全民国家安全意识和素养。
+			`
+		},
+		{
+			title: '推进高水平对外开放',
+			img: 'img/3.jpg',
+			size: '2024年7月',
+			xk: '对外开放',
+			yp: '国际合作',
+			nc: '一带一路',
+			czxt: '全球治理',
+			price: '开放发展',
+			content: `
+				全会指出，要推进高水平对外开放，构建新发展格局。要坚持对外开放的基本国策，实行更加积极主动的开放战略，形成更大范围、更宽领域、更深层次对外开放格局。要推动共建"一带一路"高质量发展，深化与各国互利合作。要积极参与全球治理体系改革和建设，推动构建人类命运共同体。要统筹国内国际两个大局，充分利用国内国际两个市场、两种资源。
+			`
+		},{
+			title: '建设现代化经济体系',
+			img: 'img/1.webp',
+			size: '2024年7月',
+			xk: '经济体系',
+			yp: '高质量发展',
+			nc: '创新驱动',
+			czxt: '产业升级',
+			price: '现代化',
+			content: `
+				全会强调，要建设现代化经济体系，推动经济高质量发展。要坚持新发展理念，构建新发展格局，推动经济发展质量变革、效率变革、动力变革。要深入实施创新驱动发展战略，加快建设创新型国家。要推进产业基础高级化、产业链现代化，提高经济质量效益和核心竞争力。要完善社会主义市场经济体制，激发各类市场主体活力。
+			`
+		},{
+			title: '推进文化强国建设',
+			img: 'img/2.png',
+			size: '2024年7月',
+			xk: '文化强国',
+			yp: '文化自信',
+			nc: '文化传承',
+			czxt: '文化创新',
+			price: '文化繁荣',
+			content: `
+				全会要求，要推进文化强国建设，增强文化自信。要坚持马克思主义在意识形态领域的指导地位，坚持社会主义先进文化前进方向。要传承弘扬中华优秀传统文化，推动中华优秀传统文化创造性转化、创新性发展。要繁荣发展社会主义文化，满足人民日益增长的精神文化需求。要提升国家文化软实力和中华文化影响力，建设社会主义文化强国。
+			`
+		}]
+	
+		var box;
+		lists.forEach((item) => {
+			box = `
+				 <div class="tj-item">
+				 	<a href="./detail.html?content=${item.title}=${item.img}=
+					 ${item.size}=${item.xk}=${item.yp}=${item.nc}=${item.czxt}
+					 =${item.price}=${item.content}">
+				 		<img src="${item.img}" alt="">
+				 		<h3>${item.title}</h3>
+				 	</a>
+				 </div>
+			`
+			$('#hPcList').append(box);
+		})
+	}
+	
+	homePcList();
+</script>

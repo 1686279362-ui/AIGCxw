@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title>二十届四中全会</title>
+		<link rel="stylesheet" href="css/index.css">
+		<link rel="stylesheet" href="js/swiper.min.css">
+		<script src="js/jquery.js"></script>
+		<script src="js/swiper.min.js"></script>
+	</head>
+	<body>
+		<!-- 导航栏 -->
+		<nav>
+			<h1>二十届四中全会</h1>
+			<ul>
+				<li><a href="index.html">首页</a></li>
+				<li><a href="summary.html">全会概况</a></li>
+				<li><a href="study.html">学习精神</a></li>
+				<li><a href="practice.html">青年实践</a></li>
+				<li><a href="message.html">留言</a></li>
+				<li><a href="m.html">移动端首页</a></li>
+			</ul>
+			<input type="text" placeholder="请搜索..." class="searchIpt">
+			<button class="searchBtn" onclick="window.location.href = './search.html'">搜索</button>
+		</nav>
+
+		<img src="./img/banner2.png" alt="" class="hengImg">
+
+		<!-- 详情 -->
+		<div class="detail banxin">
+
+			<h3 id="title" style="margin: 32px auto; text-align: center;border: 1px solid rgb(0, 85, 255); width:500px;line-height: 35px;
+				transform: skew(-10deg);color: rgb(0, 85, 255);">
+				
+			</h3>
+
+			<div class="dBox" style="text-align: center;">
+				<img id="img" src="./img/3.jpg" alt="">
+				<div class="canshu">
+					<p>发布时间：<span id="size"></span></p>
+					<p>内容分类：<span id="xk"></span></p>
+					<p>主题内容：<span id="yp"></span></p>
+					<p>学习要点：<span id="nc"></span></p>
+					<p>学习方式：<span id="czxt"></span></p>
+					<p>重要程度：<span id="price"></span></p>		
+				</div>
+			</div>
+
+			<h4 style="text-align: center;">内容详情</h4>
+			<div style="margin-top: 20px; padding: 0 30px;">
+				<p id="content" style="margin-bottom: 20px; line-height: 30px;"></p>
+			</div>
+		</div>
+
+
+		<!-- 底部 -->
+
+		
+		<footer>
+			二十届四中全会（HTML+CSS+Javascript） -- ©2025 
+		</footer>
+	</body>
+</html>
+
+<script>
+	// 获取地址上的传值
+	let obj = decodeURIComponent(window.location.search).split('=')
+	console.log(obj);
+	let title = obj[1]
+	let img = obj[2]
+	let size = obj[3]
+	let xk = obj[4]
+	let yp = obj[5]
+	let nc = obj[6]
+	let czxt = obj[7]
+	let price = obj[8]
+	let content = obj[9]
+
+	// 分别展示在页面对应的地方
+	$('#title').append(title)
+	$('#img').prop('src', img)
+	$('#size').append(size)
+	$('#xk').append(xk)
+	$('#yp').append(yp)
+	$('#nc').append(nc)
+	$('#czxt').append(czxt)
+	$('#price').append(price)
+	$('#content').append(content)
+</script>

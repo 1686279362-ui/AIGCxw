@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title>二十届四中全会-搜索</title>
+		<link rel="stylesheet" href="css/index.css">
+		<link rel="stylesheet" href="js/swiper.min.css">
+		<script src="js/jquery.js"></script>
+		<script src="js/swiper.min.js"></script>
+	</head>
+	<body>
+		<nav>
+			<h1>二十届四中全会</h1>
+			<ul>
+				<li><a href="index.html">首页</a></li>
+				<li><a href="summary.html">全会概况</a></li>
+				<li><a href="study.html">学习精神</a></li>
+				<li><a href="practice.html">青年实践</a></li>
+				<li><a href="message.html">留言</a></li>
+				<li><a href="m.html">移动端首页</a></li>
+			</ul>
+			<input type="text" placeholder="请搜索..." class="searchIpt">
+			<button class="searchBtn" onclick="window.location.href = './search.html'">搜索</button>
+		</nav>
+
+		<img src="./img/b3.jpg" alt="" class="hengImg" style="height: 500px;">
+
+		<!-- 内容1 -->
+		<div class="ss banxin">
+			<h3 class="ss-tit">全会学习资料：</h3>
+			<div class="tj-list ss-item" style="margin-bottom: 20px;" id="hPcList">
+
+			</div>
+		</div>
+
+		
+		<footer>
+			二十届四中全会（HTML+CSS+Javascript） -- ©2025 
+		</footer>
+	</body>
+</html>
+
+
+<script>
+	function homePcList() {
+		let lists = [{
+				title: '全会公报全文',
+				img: 'img/s1.jpg',
+				size: '2024年7月',
+				xk: '重要文件',
+				yp: '公报全文',
+				nc: '官方发布',
+				czxt: '权威解读',
+				price: '核心内容',
+				content: `
+				中国共产党第二十届中央委员会第四次全体会议公报。全会于2024年7月15日至18日在北京举行。全会审议通过了《中共中央关于进一步全面深化改革、推进中国式现代化的决定》。全会强调，全面深化改革是推进中国式现代化的根本动力。要坚持和完善社会主义基本经济制度，充分发挥市场在资源配置中的决定性作用，更好发挥政府作用。要健全党的领导制度体系，完善党领导各项事业的具体制度，确保党始终总揽全局、协调各方。
+			`
+			},
+			{
+				title: '重要决定解读',
+				img: 'img/2.png',
+				size: '2024年7月',
+				xk: '深化改革',
+				yp: '中国式现代化',
+				nc: '制度体系',
+				czxt: '党的领导',
+				price: '重要决定',
+				content: `
+				《中共中央关于进一步全面深化改革、推进中国式现代化的决定》是二十届四中全会审议通过的重要文件。决定强调，要坚持以人民为中心的发展思想，不断实现人民对美好生活的向往。要统筹发展和安全，有效防范化解重大风险，维护国家安全和社会稳定。决定为新时代新征程党和国家事业发展指明了方向，对于全面建设社会主义现代化国家、实现中华民族伟大复兴具有重要意义。
+			`
+			},
+			{
+				title: '学习辅导材料',
+				img: 'img/s3.jpg',
+				size: '2024年7月',
+				xk: '学习资料',
+				yp: '辅导材料',
+				nc: '深入理解',
+				czxt: '系统学习',
+				price: '全面掌握',
+				content: `
+				为帮助广大党员干部深入学习领会二十届四中全会精神，我们整理了系统的学习辅导材料。材料包括全会背景、主要议题、重要决定、核心要点等内容，帮助大家全面理解全会精神实质，准确把握全会提出的新思想、新观点、新论断，切实把思想和行动统一到全会精神上来。
+			`
+			},
+			{
+				title: '专家权威解读',
+				img: 'img/s4.jpg',
+				size: '2024年7月',
+				xk: '专家解读',
+				yp: '权威分析',
+				nc: '深度解析',
+				czxt: '理论阐释',
+				price: '实践指导',
+				content: `
+				邀请权威专家对二十届四中全会精神进行深入解读，从理论高度和实践角度全面阐释全会的重要意义、核心内容和实践要求。专家解读有助于我们更好地理解全会的战略部署，准确把握改革发展的方向，为贯彻落实全会精神提供理论支撑和实践指导。
+			`
+			},
+			{
+				title: '会议精神要点',
+				img: 'img/s5.jpg',
+				size: '2024年7月',
+				xk: '核心要点',
+				yp: '精神实质',
+				nc: '关键内容',
+				czxt: '重点把握',
+				price: '系统梳理',
+				content: `
+				二十届四中全会精神要点包括：全面深化改革是推进中国式现代化的根本动力；健全党的领导制度体系，确保党始终总揽全局、协调各方；完善中国特色社会主义法治体系，建设社会主义法治国家；坚持以人民为中心的发展思想，不断实现人民对美好生活的向往；统筹发展和安全，有效防范化解重大风险。
+			`
+			},
+			
+			{
+				title: '实践案例汇编',
+				img: 'img/s6.jpg',
+				size: '2024年7月',
+				xk: '实践案例',
+				yp: '典型经验',
+				nc: '成功做法',
+				czxt: '学习借鉴',
+				price: '示范引领',
+				content: `
+				汇编各地各部门学习贯彻二十届四中全会精神的实践案例，展示在全面深化改革、推进中国式现代化等方面的典型经验和成功做法。这些案例为其他地区和部门提供了学习借鉴的范例，有助于推动全会精神在各地落地生根、开花结果。
+			`
+			},
+			
+			{
+				title: '学习心得体会',
+				img: 'img/1.webp',
+				size: '2024年7月',
+				xk: '学习心得',
+				yp: '思想感悟',
+				nc: '认识体会',
+				czxt: '交流分享',
+				price: '共同提高',
+				content: `
+				收集整理广大党员干部学习二十届四中全会精神的心得体会，分享学习感悟和思想认识。通过交流学习心得，促进相互启发、共同提高，推动学习往深里走、往实里走、往心里走，切实把学习成果转化为推动工作的强大动力。
+			`
+			},
+			
+			{
+				title: '视频学习资料',
+				img: 'img/4.webp',
+				size: '2024年7月',
+				xk: '视频资料',
+				yp: '影像学习',
+				nc: '直观理解',
+				czxt: '多媒体',
+				price: '生动形象',
+				content: `
+				提供二十届四中全会相关的视频学习资料，包括全会新闻报道、专家访谈、专题解读等内容。视频资料形式生动、内容直观，有助于大家更好地理解和掌握全会精神，提高学习的针对性和实效性。
+			`
+			},
+			
+			{
+				title: '学习测试题库',
+				img: 'img/5.jpg',
+				size: '2024年7月',
+				xk: '测试题库',
+				yp: '知识检验',
+				nc: '巩固提高',
+				czxt: '学习评估',
+				price: '查漏补缺',
+				content: `
+				提供二十届四中全会精神学习测试题库，帮助党员干部检验学习效果，巩固学习成果。通过测试，可以及时发现学习中的薄弱环节，有针对性地加强学习，确保全面准确理解全会精神，提高学习的系统性和深入性。
+			`
+			},
+			
+			{
+				title: '学习交流平台',
+				img: 'img/6.jpg',
+				size: '2024年7月',
+				xk: '交流平台',
+				yp: '互动学习',
+				nc: '经验分享',
+				czxt: '共同进步',
+				price: '学习共同体',
+				content: `
+				搭建二十届四中全会精神学习交流平台，为党员干部提供学习交流、经验分享、互动讨论的空间。通过平台，大家可以分享学习心得、交流实践体会、探讨疑难问题，形成浓厚的学习氛围，共同提高学习贯彻全会精神的能力和水平。
+			`
+			},
+		]
+
+
+		var box;
+		lists.forEach((item) => {
+			box = `
+				 <div class="tj-item">
+				 	<a href="./detail.html?content=${item.title}=${item.img}=
+					 ${item.size}=${item.xk}=${item.yp}=${item.nc}=${item.czxt}
+					 =${item.price}=${item.content}">
+				 		<img src="${item.img}" alt="">
+				 		<h3>${item.title}</h3>
+				 	</a>
+				 </div>
+			`
+			$('#hPcList').append(box);
+		})
+	}
+
+	homePcList();
+</script>
